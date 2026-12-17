@@ -337,6 +337,13 @@ input[type="radio"], input[type="checkbox"] { accent-color: var(--tinta); }
 .grafico .punto-menor { fill: var(--verde); stroke: #fff; stroke-width: 1; }
 .grafico .caida { fill: #e34948; opacity: .14; }
 .grafico .caida-texto { fill: #8f1d1c; font-weight: 500; }
+.grafico .banda { fill: var(--verde); opacity: .15; }
+.grafico .linea-actual { fill: none; stroke: var(--rojo); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.grafico .punto-actual { fill: var(--rojo); stroke: #fff; stroke-width: 1.5; }
+.muestra--tipico, .muestra--actual { height: 3px; border: 0; vertical-align: 3px; }
+.muestra--tipico { background: var(--verde); }
+.muestra--actual { background: var(--rojo); }
+.muestra--horquilla { background: rgba(31, 107, 69, .18); border: 0; }
 .grafico .cursor-linea { stroke: var(--tinta-3); stroke-width: 1; }
 .grafico rect[tabindex]:focus-visible { outline: 2px solid var(--azul); }
 .globo { position: absolute; pointer-events: none; background: var(--tinta); color: #fff; font-size: .86rem; padding: .25rem .5rem; white-space: nowrap; margin-top: -2.2rem; }
