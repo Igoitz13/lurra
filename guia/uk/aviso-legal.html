@@ -46,7 +46,7 @@
   <div class="cima__titulo">
     <nav class="migas" aria-label="Навігаційний ланцюжок"><a href="../../uk.html">Головна</a></nav>
     <h1>Правова інформація</h1>
-    <p class="entrada">Останнє оновлення: листопад 2026 року.</p>
+    <p class="entrada">Останнє оновлення: грудень 2026 року.</p>
   </div>
 </div>
 <div class="legal">
@@ -59,18 +59,22 @@
 <p>Lurra — це сайт, який просто в браузері відвідувача готує звіт про сільську ділянку на основі відкритих державних сервісів даних. Звіт має довідковий характер і не має юридичної сили: це не офіційна картографія, не довідка, не оцінка вартості й не містобудівний висновок, і він не замінює nota simple з Registro de la Propiedad (витягу з реєстру нерухомості), відомостей муніципалітету чи роботи компетентного фахівця.</p>
 
 <h2>Звідки беруться дані</h2>
-<p>Lurra не має власної бази даних. Кожен звіт складається в момент запиту з відповідей таких сервісів:</p>
+<p>Lurra не має власної бази даних ділянок. Кожен звіт складається в момент запиту з відповідей цих сервісів. Лише три відкриті шари Міністерства екологічного переходу Іспанії (підземні води, зони, вразливі до нітратів, і оселища, важливі для Співтовариства) беруться з копій, які Lurra зберігає з датою на власному сайті, щоб звіт не залежав від того, чи відповість Європейська агенція з довкілля:</p>
 <ul>
-<li>Ділянки й кадастрові дані: Dirección General del Catastro (Головне управління кадастру Іспанії). Звіт є похідним твором і не замінює кадастрової довідки (certificación catastral).</li>
+<li>Ділянки й кадастрові дані: Dirección General del Catastro (Головне управління кадастру Іспанії). Звіт є похідним твором і не замінює кадастрової довідки (certificación catastral). У Наваррі, Алаві, Біскайї та Гіпускоа — кадастри уряду Наварри та провінційних рад (diputaciones forales).</li>
+<li>Ділянки у Франції: Plan cadastral informatisé Генеральної дирекції державних фінансів Франції (DGFiP) через API Carto Національного інституту географічної та лісової інформації Франції (IGN), Licence Ouverte 2.0.</li>
 <li>Контури й використання земель: SIGPAC, Fondo Español de Garantía Agraria (FEGA).</li>
 <li>Зони затоплення: Sistema Nacional de Cartografía de Zonas Inundables, Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO), через IDEE. Поза Іспанією — глобальна карта небезпеки річкових повеней GloFAS (Служба управління надзвичайними ситуаціями Copernicus і Спільний дослідницький центр Європейської комісії).</li>
 <li>Орієнтовний містобудівний статус: Sistema de Información Urbana (SIU), Ministerio de Vivienda y Agenda Urbana.</li>
-<li>Мережа Natura 2000 і природоохоронні території: Inventario Español del Patrimonio Natural y de la Biodiversidad (MITECO). Поза Іспанією — Європейське агентство з довкілля та Protected Planet, світова база природоохоронних територій UNEP-WCMC і МСОП (www.protectedplanet.net).</li>
+<li>Мережа Natura 2000 і природоохоронні території: Inventario Español del Patrimonio Natural y de la Biodiversidad (MITECO). Поза Іспанією — Європейське агентство з довкілля та Protected Planet, світова база природоохоронних територій UNEP-WCMC і МСОП (www.protectedplanet.net). Звідти ж береться Natura 2000, коли європейська агенція не відповідає.</li>
+<li>Оселища, важливі для Співтовариства: звіт за статтею 17 Директиви про оселища, Європейська агенція з довкілля. В Іспанії, якщо вона не відповідає, — копія в Lurra поширення, опублікованого MITECO.</li>
 <li>Рельєф і ортофотоплан: © Instituto Geográfico Nacional de España (MDT і PNOA), CC-BY 4.0, scne.es. Поза Іспанією — Terrain Tiles (Mapzen і AWS).</li>
 <li>Рослинність за супутниковими даними: містить змінені дані Copernicus Sentinel, надані Earth Search (Element 84) на AWS.</li>
 <li>Земний покрив: Sentinel-2 10 m Land Use/Land Cover від Impact Observatory, Microsoft і Esri, CC-BY 4.0.</li>
 <li>Тип ґрунту: SoilGrids 2.0 від ISRIC – World Soil Information, CC-BY 4.0.</li>
-<li>Підземні води: стан масивів підземних вод за планами управління річковими басейнами, Європейське агентство з довкілля (WISE).</li>
+<li>Клімат: реаналізи ERA5 і ERA5-Land програми Copernicus (ECMWF) через Open-Meteo, CC-BY 4.0.</li>
+<li>Підземні води: стан масивів підземних вод у планах управління річковими басейнами. В Іспанії — копія в Lurra даних, які публікує MITECO; в решті Європи — Європейська агенція з довкілля (WISE).</li>
+<li>Зони, вразливі до нітратів: у Наваррі — уряд Наварри (IDENA); в решті Іспанії — копія в Lurra зон, які збирає MITECO; в решті ЄС — Європейська агенція з довкілля (WISE).</li>
 <li>Під’їзд і найближча інфраструктура: © учасники OpenStreetMap (ODbL), дані запитуються через публічні сервери Overpass.</li>
 <li>Скотопрогінні шляхи й публічні ліси: Red General de Vías Pecuarias та Inventario de la propiedad de los montes з Inventario Español del Patrimonio Natural y de la Biodiversidad (MITECO). У США публічні землі: Protected Areas Database of the United States (PAD-US) Геологічної служби США (USGS).</li>
 <li>Пожежі: Європейська інформаційна система з лісових пожеж (EFFIS) і Глобальна інформаційна система з пожеж (GWIS) програми Copernicus і Спільного дослідницького центру Європейської комісії, CC-BY 4.0.</li>

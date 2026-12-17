@@ -255,6 +255,8 @@ input[type="radio"], input[type="checkbox"] { accent-color: var(--tinta); }
   position: sticky; top: 0; background: #fff; border-bottom: var(--linea); z-index: 500;
 }
 .acciones .boton { padding: .6rem 1rem; font-size: 1.12rem; }
+/* «Más opciones»: solo en pantallas estrechas, donde las acciones secundarias van plegadas. */
+.acciones .acciones__mas { display: none; }
 .sat-control { margin-top: 1.25rem; }
 .zona-informe > .sat-control { width: min(100% - 2 * var(--lado), 54rem); }
 .sat-avance { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; background: #fff; border: 1px solid var(--tinta); padding: .7rem 1rem; font-size: 1rem; }
@@ -546,6 +548,15 @@ main { counter-reset: bloque; }
   /* En el móvil la barra de acciones no se queda fija: taparía un tercio de la pantalla. */
   .zona-informe > .acciones { position: static; }
   .acciones .boton { flex: 1 1 45%; padding: .6rem .5rem; font-size: 1.02rem; text-align: center; }
+  /* Solo guardar, compartir y «Más opciones» a la vista: las nueve acciones ocupaban media pantalla. */
+  .acciones .acciones__mas { display: inline-flex; flex-basis: 100%; }
+  .acciones .acciones__mas::after { content: "▾"; font-size: .9em; }
+  .acciones--abiertas .acciones__mas::after { content: "▴"; }
+  .acciones:not(.acciones--abiertas) .acciones__extra { display: none; }
+  /* Al desplegar, las acciones de más salen debajo del botón: guardar y compartir no se mueven. */
+  .acciones .acciones__mas { order: 1; }
+  .acciones .acciones__extra { order: 2; }
+  .acciones .estado { order: 3; }
   .informe { font-size: 1rem; }
   .cima__coords span:nth-child(even) { display: none; }
   .cima__escala { display: none; }

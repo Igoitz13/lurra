@@ -46,7 +46,7 @@
   <div class="cima__titulo">
     <nav class="migas" aria-label="页面路径"><a href="../../zh-hans.html">首页</a></nav>
     <h1>法律声明</h1>
-    <p class="entrada">最后更新：2026年11月。</p>
+    <p class="entrada">最后更新：2026年12月。</p>
   </div>
 </div>
 <div class="legal">
@@ -59,18 +59,22 @@
 <p>Lurra 是一个网站，它利用公共数据服务，在访问者的浏览器中生成关于一块农村宗地的报告。报告仅供参考，不具约束力：它不是官方制图，不是证明文件，不是估价，也不是规划报告，不能代替 Registro de la Propiedad（产权登记处）出具的产权登记摘要（nota simple）、市镇政府提供的信息或合格专业技术人员的工作。</p>
 
 <h2>数据从何而来</h2>
-<p>Lurra 没有自己的数据库。每份报告都是根据以下服务当时返回的结果即时生成的：</p>
+<p>Lurra 没有自己的地块数据库。每份报告都是当场根据这些服务的响应生成的。只有西班牙生态转型部的三个公开图层（地下水、硝酸盐易污染区和具有共同体重要性的栖息地）来自 Lurra 在自己网站上保存、注明日期的副本，这样报告就不必依赖欧洲环境署是否响应：</p>
 <ul>
-<li>宗地和地籍数据：Dirección General del Catastro（西班牙地籍总局）。报告属于衍生作品，不能代替地籍证明。</li>
+<li>宗地和地籍数据：Dirección General del Catastro（西班牙地籍总局）。报告属于衍生作品，不能代替地籍证明。在纳瓦拉、阿拉瓦、比斯开和吉普斯夸，则为纳瓦拉政府和各省议会（diputaciones forales）的地籍。</li>
+<li>法国宗地：法国公共财政总局（DGFiP）的 Plan cadastral informatisé，经由法国国家地理与森林信息研究所（IGN）的 API Carto，Licence Ouverte 2.0。</li>
 <li>图斑和土地用途：SIGPAC，Fondo Español de Garantía Agraria（FEGA，西班牙农业保障基金）。</li>
 <li>洪水区：Sistema Nacional de Cartografía de Zonas Inundables（国家洪水区制图系统），Ministerio para la Transición Ecológica y el Reto Demográfico（MITECO，生态转型和人口挑战部），经由 IDEE（西班牙空间数据基础设施）获取。西班牙以外：GloFAS 全球河流洪水危险性地图（Copernicus 应急管理服务和欧盟委员会联合研究中心）。</li>
 <li>参考性规划分类：Sistema de Información Urbana（SIU，城市信息系统），Ministerio de Vivienda y Agenda Urbana（住房和城市议程部）。</li>
-<li>Natura 2000 网络和自然保护地：Inventario Español del Patrimonio Natural y de la Biodiversidad（西班牙自然遗产与生物多样性名录，MITECO）。西班牙以外：欧洲环境署，以及由 UNEP-WCMC 和世界自然保护联盟（IUCN）管理的全球保护地数据库 Protected Planet（www.protectedplanet.net）。</li>
+<li>Natura 2000 网络和自然保护地：Inventario Español del Patrimonio Natural y de la Biodiversidad（西班牙自然遗产与生物多样性名录，MITECO）。西班牙以外：欧洲环境署，以及由 UNEP-WCMC 和世界自然保护联盟（IUCN）管理的全球保护地数据库 Protected Planet（www.protectedplanet.net）。欧洲环境署没有响应时，Natura 2000 也取自这里。</li>
+<li>具有共同体重要性的栖息地：《栖息地指令》第 17 条报告，欧洲环境署。在西班牙，如其没有响应，则使用 Lurra 保存的 MITECO 所发布分布图的副本。</li>
 <li>地形和正射影像：© Instituto Geográfico Nacional de España（MDT 和 PNOA），CC-BY 4.0，scne.es。西班牙以外：Terrain Tiles（Mapzen 和 AWS）。</li>
 <li>卫星植被数据：包含经修改的 Copernicus Sentinel 数据，由 Earth Search（Element 84）在 AWS 上提供。</li>
 <li>地表覆盖：Sentinel-2 10 m Land Use/Land Cover，由 Impact Observatory、Microsoft 和 Esri 制作，CC-BY 4.0。</li>
 <li>土壤类型：SoilGrids 2.0，ISRIC – World Soil Information，CC-BY 4.0。</li>
-<li>地下水：流域管理计划中地下水体的状况，欧洲环境署（WISE）。</li>
+<li>气候：Copernicus（ECMWF）的 ERA5 和 ERA5-Land 再分析数据，经由 Open-Meteo，CC-BY 4.0。</li>
+<li>地下水：流域管理计划中地下水体的状况。在西班牙为 Lurra 保存的 MITECO 所发布数据的副本；在欧洲其他地区为欧洲环境署（WISE）。</li>
+<li>硝酸盐易污染区：在纳瓦拉为纳瓦拉政府（IDENA）；在西班牙其他地区为 Lurra 保存的 MITECO 汇总的划定结果副本；在欧盟其他地区为欧洲环境署（WISE）。</li>
 <li>道路与周边设施：© OpenStreetMap 贡献者（ODbL），通过 Overpass 公共服务器查询。</li>
 <li>传统牧道和公有林：Red General de Vías Pecuarias（国家传统牧道网络）和 Inventario de la propiedad de los montes（林地权属名录），均属于 Inventario Español del Patrimonio Natural y de la Biodiversidad（MITECO）。在美国，公有土地数据来自美国地质调查局（USGS）的 Protected Areas Database of the United States（PAD-US）。</li>
 <li>野火：欧洲森林火灾信息系统（EFFIS）和全球野火信息系统（GWIS），由 Copernicus 和欧盟委员会联合研究中心提供，CC-BY 4.0。</li>
